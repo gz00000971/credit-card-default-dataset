@@ -1,0 +1,3 @@
+,estimate,lower_95,upper_95
+Wald (normal approximation),0.22126,0.21656,0.22596
+Bootstrap percentile (B = 2000),0.22126,0.21649,0.2256

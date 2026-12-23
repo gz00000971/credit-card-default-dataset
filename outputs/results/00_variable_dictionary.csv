@@ -1,0 +1,10 @@
+variable,description,type
+LIMIT_BAL,"Credit limit (NT$), incl. supplementary cards",numeric
+SEX,"1 = male, 2 = female",categorical
+EDUCATION,"1 = graduate school, 2 = university, 3 = high school, 4 = others",categorical
+MARRIAGE,"1 = married, 2 = single, 3 = others",categorical
+AGE,Age in years,numeric
+PAY_1 ... PAY_6,"Repayment status, Sep ... Apr 2005: -1 = paid duly, 1-9 = months of delay",ordinal
+BILL_AMT1 ... BILL_AMT6,"Bill statement amount (NT$), Sep ... Apr 2005",numeric
+PAY_AMT1 ... PAY_AMT6,"Amount paid (NT$), Sep ... Apr 2005",numeric
+default,"Default payment in Oct 2005 (1 = yes, 0 = no)",target

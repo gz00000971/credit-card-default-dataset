@@ -1,0 +1,4 @@
+,accuracy,precision,recall,f1,roc_auc,average_precision
+Baseline (always 'no default'),0.779 ± 0.0,0.0 ± 0.0,0.0 ± 0.0,0.0 ± 0.0,0.5 ± 0.0,0.221 ± 0.0
+Logistic regression,0.816 ± 0.004,0.682 ± 0.023,0.318 ± 0.007,0.434 ± 0.011,0.768 ± 0.01,0.53 ± 0.012
+Logistic regression (balanced),0.775 ± 0.004,0.492 ± 0.007,0.584 ± 0.009,0.534 ± 0.008,0.77 ± 0.01,0.529 ± 0.011
